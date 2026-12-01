@@ -1,0 +1,38 @@
+[
+  {
+    "file": "best_resnet34_fold0_hf_s2.pt",
+    "arch": "Unet",
+    "encoder": "resnet34",
+    "scale": 2
+  },
+  {
+    "file": "best_resnet34_fold0_pd_s2.pt",
+    "arch": "Unet",
+    "encoder": "resnet34",
+    "scale": 2
+  },
+  {
+    "file": "best_resnet34_fold1_pd_s2.pt",
+    "arch": "Unet",
+    "encoder": "resnet34",
+    "scale": 2
+  },
+  {
+    "file": "best_resnet34_fold2_pd_s2.pt",
+    "arch": "Unet",
+    "encoder": "resnet34",
+    "scale": 2
+  },
+  {
+    "file": "best_resnet34_fold3_pd_s2.pt",
+    "arch": "Unet",
+    "encoder": "resnet34",
+    "scale": 2
+  },
+  {
+    "file": "best_resnet34_fold4_pd_s2.pt",
+    "arch": "Unet",
+    "encoder": "resnet34",
+    "scale": 2
+  }
+]

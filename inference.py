@@ -72,7 +72,7 @@ def load_member(spec):
             _CACHE.move_to_end(key)
             return _CACHE[key]
         m = build_model(spec.get("arch", "Unet"), spec["encoder"], spec.get("scale", 1))
-        sd = torch.load(os.path.join(WEIGHTS_DIR, key), map_location="cpu")
+        sd = torch.load(os.path.join(WEIGHTS_DIR, key), map_location="cpu", weights_only=True)
         if isinstance(sd, dict) and "state_dict" in sd:
             sd = sd["state_dict"]
         has_prefix_model = any(k.startswith("net.") for k in m.state_dict())
